@@ -17,7 +17,26 @@ return;
 const tarefa = document.createElement("li");
 
 
-tarefa.textContent = input.value;
+const textoTarefa = document.createElement("span");
+
+textoTarefa.textContent = input.value;
+
+
+const botaoExcluir = document.createElement("button");
+
+botaoExcluir.textContent = "🗑️";
+
+
+botaoExcluir.onclick = function(){
+
+tarefa.remove();
+
+};
+
+
+tarefa.appendChild(textoTarefa);
+
+tarefa.appendChild(botaoExcluir);
 
 
 lista.appendChild(tarefa);
